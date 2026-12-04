@@ -1,6 +1,6 @@
 # Maintainer: MeronPan35 <MeronPan35>
 pkgname=copt
-pkgver=8.0.3
+pkgver=8.0.7
 pkgrel=1
 pkgdesc="Cardinal Optimizer (COPT) - Mathematical optimization solver"
 arch=('x86_64')
@@ -8,7 +8,7 @@ url="https://www.shanshu.ai/copt"
 license=('custom')
 depends=('glibc')
 source=("https://pub.shanshu.ai/download/copt/${pkgver}/linux64/CardinalOptimizer-${pkgver}-lnx64.tar.gz")
-sha256sums=('9360946df8bdd8d968ec872f856913b285bc41cbe2d17dcb5458befe7b1d42e7')
+sha256sums=('2ccc00a88dee16f89df28a58edfdb96b53bf095e1134f40d1e1c086d24294af0')
 
 package() {
   # Extract creates CardinalOptimizer-X.X.X-lnx64/copt80/
